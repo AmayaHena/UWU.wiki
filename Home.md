@@ -11,5 +11,5 @@ On this Wiki I'll detail the few features of this Language.
 You can find some Code Sample at the end.
 
 For the ones who already know C you just have to read :
-- #Basic(s)
-- #ProtoDoc
+- Basic(s)
+- ProtoDoc
