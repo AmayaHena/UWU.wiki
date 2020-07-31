@@ -1,3 +1,5 @@
+(Okay the joke went definitely too far... '-')
+
 Welcome to the UWU wiki!
 
 UWU is a try to make an exotic programing language.
