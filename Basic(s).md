@@ -47,3 +47,12 @@ bar...
 / /_/ / | |/ |/ / /_/ /
 \____/  |__/|__/\____/
 ```
+
+**Values**
+---
+
+In UWU there is no string or array, it's all about integers.
+
+Assuming this language is basing on C, an integer can also be printed as a character as referenced to the ASCII table.
+
+Keep it in mind, or you won't be able to make a "Hello World!" program in UWU.
