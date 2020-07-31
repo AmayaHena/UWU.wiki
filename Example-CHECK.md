@@ -6,15 +6,29 @@
 \____/  |__/|__/\____/
 
 GIMMEEEE foo 0
+GIMMEEEE bar 1
+
+GIMMEEEE ToPrint 121
 GIMMEEEE NewLine 10
 
-PRINTOWO foo
+CHECKUWU foo 0
+PRINTUWU ToPrint
+
 PRINTUWU NewLine
 
-WHILUWU foo 10
-ADDUWU foo 1
+CHECKUWU foo bar
+PRINTUWU ToPrint
 
-PRINTOWO foo
+PRINTUWU NewLine
+
+CHECKOWO bar 1
+PRINTUWU ToPrint
+
+PRINTUWU NewLine
+
+CHECKOWO bar foo
+PRINTUWU ToPrint
+
 PRINTUWU NewLine
 
 UWU
