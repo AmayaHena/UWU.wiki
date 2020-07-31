@@ -4,6 +4,8 @@
 
 # Documentation
 
+[[Basic(s)]]
+
 [[Value from main]]
 
 [[Maths]]
