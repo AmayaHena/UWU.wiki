@@ -30,9 +30,9 @@ GIMMEEEE it 10 // int it = 10
 
 ## PRINT
 
-PRINTOWO it // print it (printf)
+PRINTOWO it // print it (printf %d)
 
-PRINTUWU it // print it (putchar)
+PRINTUWU it // print it (printf %c)
 
 
 ## CONTROL STRUCTURE
