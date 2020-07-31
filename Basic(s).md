@@ -53,6 +53,8 @@ bar...
 
 In UWU there is no string or array, it's all about integers.
 
+Variables names in this language are only in character, so only from 'a' to 'z' and from 'A' to 'Z'.
+
 Assuming this language is basing on C, an integer can also be printed as a character as referenced to the ASCII table.
 
 Keep it in mind, or you won't be able to make a "Hello World!" program in UWU.
